@@ -1,0 +1,9 @@
+/* web-starter (maxigrub24): Notes, configs, and quick prototypes. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
